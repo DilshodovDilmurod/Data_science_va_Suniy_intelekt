@@ -1,0 +1,2 @@
+# Data_science_va_Suniy_intelekt
+Data_science_va_Suniy_intelekt
